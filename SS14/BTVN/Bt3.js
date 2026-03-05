@@ -34,13 +34,13 @@ const productForm = (e) => {
     let newName = inputElement.value;
     let newPrice = inputElements.value;
 
-    let newTodo = {
+    let newProduct = {
         id: Date.now(),
         name: newName,
         price: newPrice
     }
 
-    products.push(newTodo);
+    products.push(newProduct);
     productsList();
     inputElement.value = ``;
     inputElements.value = ``;
@@ -49,11 +49,11 @@ const productForm = (e) => {
 let buttonAddElement = document.getElementById("submit");
 buttonAddElement.addEventListener("click", productForm);
 
-const deleteElement = (idTodo) => {
-    let indexTodo = products.findIndex((todo) => {
-        return todo.id === idTodo;
+const deleteElement = (idProduct) => {
+    let indexProduct = products.findIndex((product) => {
+        return product.id === idProduct;
     });
 
-    products.splice(indexTodo, 1);
+    products.splice(indexProduct, 1);
     productsList();
 }

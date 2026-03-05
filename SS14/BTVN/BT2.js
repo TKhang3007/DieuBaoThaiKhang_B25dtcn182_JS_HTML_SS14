@@ -30,13 +30,13 @@ const productForm = (e) => {
     let newName = inputElement.value;
     let newPrice = inputElements.value;
 
-    let newTodo = {
+    let newProduct = {
         id: Date.now(),
         name: newName,
         price: newPrice
     }
 
-    products.push(newTodo);
+    products.push(newProduct);
     productsList();
     inputElement.value = ``;
     inputElements.value = ``;
